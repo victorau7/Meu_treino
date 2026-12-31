@@ -1,5 +1,7 @@
 # Meu Treino e Peso
 
+**Ao vivo:** https://meutreino-tau.vercel.app/
+
 App web de acompanhamento diário de peso, IMC, treinos e medidas corporais.
 
 - Peso diário com IMC e evolução
